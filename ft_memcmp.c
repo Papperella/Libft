@@ -6,11 +6,11 @@
 /*   By: gb-c-d-p <gb-c-d-p@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/01 16:27:03 by gb-c-d-p          #+#    #+#             */
-/*   Updated: 2026/12/07 17:45:50 by gb-c-d-p         ###   ########.fr       */
+/*   Updated: 2026/12/07 18:01:21 by gb-c-d-p         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <libft.h>
+#include "libft.h"
 
 int ft_memcmp(const void *s1, const void *s2, size_t n)
 {

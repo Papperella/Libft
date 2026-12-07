@@ -6,11 +6,11 @@
 /*   By: gb-c-d-p <gb-c-d-p@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/24 14:23:43 by gb-c-d-p          #+#    #+#             */
-/*   Updated: 2026/12/07 17:44:15 by gb-c-d-p         ###   ########.fr       */
+/*   Updated: 2026/12/07 18:01:21 by gb-c-d-p         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <libft.h>
+#include "libft.h"
 
 void	ft_bzero(void *s, unsigned int n)
 {

@@ -6,11 +6,11 @@
 /*   By: gb-c-d-p <gb-c-d-p@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/01 17:10:45 by gb-c-d-p          #+#    #+#             */
-/*   Updated: 2026/12/07 17:47:13 by gb-c-d-p         ###   ########.fr       */
+/*   Updated: 2026/12/07 18:01:21 by gb-c-d-p         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <libft.h>
+#include "libft.h"
 
 char    *ft_strnstr(const char *haystack, const char *needle, size_t len)
 {

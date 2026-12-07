@@ -6,11 +6,11 @@
 /*   By: gb-c-d-p <gb-c-d-p@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/01 14:04:25 by gb-c-d-p          #+#    #+#             */
-/*   Updated: 2026/12/07 17:47:07 by gb-c-d-p         ###   ########.fr       */
+/*   Updated: 2026/12/07 18:01:21 by gb-c-d-p         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <libft.h>
+#include "libft.h"
 
 int ft_strncmp(const char *s1, const char *s2, size_t n)
 {

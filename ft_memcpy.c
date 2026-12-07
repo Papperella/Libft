@@ -6,11 +6,11 @@
 /*   By: gb-c-d-p <gb-c-d-p@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/24 14:50:54 by gb-c-d-p          #+#    #+#             */
-/*   Updated: 2026/12/07 17:45:56 by gb-c-d-p         ###   ########.fr       */
+/*   Updated: 2026/12/07 18:01:21 by gb-c-d-p         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <libft.h>
+#include "libft.h"
 
 void	*ft_memcpy(void *dest, const void *src, unsigned int n)
 {
