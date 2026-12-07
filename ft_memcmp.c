@@ -6,13 +6,11 @@
 /*   By: gb-c-d-p <gb-c-d-p@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/01 16:27:03 by gb-c-d-p          #+#    #+#             */
-/*   Updated: 2026/12/01 17:03:18 by gb-c-d-p         ###   ########.fr       */
+/*   Updated: 2026/12/07 17:45:50 by gb-c-d-p         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include<stdio.h>
-#include<unistd.h>
-#include<string.h>
+#include <libft.h>
 
 int ft_memcmp(const void *s1, const void *s2, size_t n)
 {
@@ -33,7 +31,7 @@ int ft_memcmp(const void *s1, const void *s2, size_t n)
     }
 	return (0);
 }
-
+/*
 int main ()
 {
 	char	ptr1[100] = "aAA";
@@ -42,4 +40,4 @@ int main ()
 	printf("MINE: %d\n", ft_memcmp(ptr1, ptr2, 3));
 	printf("STD: %d\n", memcmp(ptr1, ptr2, 3));
 	return(0);
-}
+}*/

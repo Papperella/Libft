@@ -6,13 +6,11 @@
 /*   By: gb-c-d-p <gb-c-d-p@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/01 18:32:47 by gb-c-d-p          #+#    #+#             */
-/*   Updated: 2026/12/01 18:32:50 by gb-c-d-p         ###   ########.fr       */
+/*   Updated: 2026/12/07 17:43:49 by gb-c-d-p         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdlib.h>
-#include <unistd.h>
-#include <stdio.h>
+#include <libft.h>
 
 int	ft_atoi(char *str)
 {

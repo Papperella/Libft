@@ -6,22 +6,13 @@
 /*   By: gb-c-d-p <gb-c-d-p@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 14:24:20 by gb-c-d-p          #+#    #+#             */
-/*   Updated: 2026/11/30 17:05:45 by gb-c-d-p         ###   ########.fr       */
+/*   Updated: 2026/12/07 17:49:27 by gb-c-d-p         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdio.h>
-#include <unistd.h>
+#include <libft.h>
 
-size_t	ft_strlen(const char *str)
-{
-	unsigned int	i;
-
-	i = 0;
-	while (str[i])
-		i++;
-	return(i);
-}
+size_t	ft_strlen(const char *str);
 
 size_t	ft_strlcat(char *dst, const char *src, size_t size)
 {

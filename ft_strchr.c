@@ -6,13 +6,11 @@
 /*   By: gb-c-d-p <gb-c-d-p@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 17:10:25 by gb-c-d-p          #+#    #+#             */
-/*   Updated: 2026/11/30 18:52:54 by gb-c-d-p         ###   ########.fr       */
+/*   Updated: 2026/12/07 17:47:58 by gb-c-d-p         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include<stdio.h>
-#include<unistd.h>
-#include<string.h>
+#include <libft.h>
 
 char    *ft_strchr(const char *s, int c)
 {
@@ -32,9 +30,9 @@ char    *ft_strchr(const char *s, int c)
 /*
 int main ()
 {
-	char	ptr[100] = "Hello, World";
+	char	ptr[100] = "";
 
-	printf("MINE: %s\n", ft_strchr(ptr, '\0'));
-	printf("STD: %s\n", strchr(ptr, '\0'));
+	printf("MINE: %p\n", ft_strchr(ptr, '\0'));
+	printf("STD: %p\n", strchr(ptr, '\0'));
 	return(0);
 }*/

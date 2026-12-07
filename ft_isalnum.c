@@ -3,25 +3,19 @@
 /*                                                        :::      ::::::::   */
 /*   ft_isalnum.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: gb-c-d-p <marvin@42.fr>                    +#+  +:+       +#+        */
+/*   By: gb-c-d-p <gb-c-d-p@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 15:38:00 by gb-c-d-p          #+#    #+#             */
-/*   Updated: 2026/11/23 15:38:03 by gb-c-d-p         ###   ########.fr       */
+/*   Updated: 2026/12/07 17:50:49 by gb-c-d-p         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include<stdio.h>
-#include<unistd.h>
+#include <libft.h>
 
-int	ft_isalpha(int c)
-{
-	return ((c >= 'A' && c <= 'Z') || (c >= 'a' && c <= 'z'));
-}
 
-int	ft_isdigit(int c)
-{
-	return (c >= '0' && c <= '9');
-}
+int	ft_isalpha(int c);
+
+int	ft_isdigit(int c);
 
 int	ft_isalnum(int c)
 {

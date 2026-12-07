@@ -6,13 +6,11 @@
 /*   By: gb-c-d-p <gb-c-d-p@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/01 15:17:45 by gb-c-d-p          #+#    #+#             */
-/*   Updated: 2026/12/01 16:12:56 by gb-c-d-p         ###   ########.fr       */
+/*   Updated: 2026/12/07 17:45:44 by gb-c-d-p         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include<stdio.h>
-#include<unistd.h>
-#include<string.h>
+#include <libft.h>
 
 void	*ft_memchr(const void *s, int c, size_t n)
 {

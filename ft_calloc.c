@@ -6,16 +6,11 @@
 /*   By: gb-c-d-p <gb-c-d-p@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 14:23:42 by gb-c-d-p          #+#    #+#             */
-/*   Updated: 2026/12/07 16:40:42 by gb-c-d-p         ###   ########.fr       */
+/*   Updated: 2026/12/07 17:45:08 by gb-c-d-p         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include<stdio.h>
-#include<unistd.h>
-#include<stdlib.h>
-#include <string.h>
-#include <stdint.h>
-#include <limits.h>
+#include <libft.h>
 
 void	*ft_calloc(size_t nmemb, size_t size)
 {
