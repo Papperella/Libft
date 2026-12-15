@@ -3,17 +3,16 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strdup.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: gb-c-d-p <gb-c-d-p@student.42.fr>          +#+  +:+       +#+        */
+/*   By: paperella <paperella@student.42.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 16:43:43 by gb-c-d-p          #+#    #+#             */
-/*   Updated: 2026/12/11 15:53:45 by gb-c-d-p         ###   ########.fr       */
+/*   Updated: 2026/12/15 22:01:39 by paperella        ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
-# include <bsd/string.h>
+// #include <bsd/string.h>
 
-size_t  ft_strlen(const char *s);
 
 char    *ft_strdup(const char *s)
 {

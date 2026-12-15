@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   libft.h                                            :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: gb-c-d-p <gb-c-d-p@student.42.fr>          +#+  +:+       +#+        */
+/*   By: paperella <paperella@student.42.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 17:38:38 by gb-c-d-p          #+#    #+#             */
-/*   Updated: 2026/12/07 17:45:01 by gb-c-d-p         ###   ########.fr       */
+/*   Updated: 2026/12/15 22:01:30 by paperella        ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,7 +20,6 @@
 #include <stdint.h>
 #include <limits.h>
 #include <errno.h>
-
 
 typedef struct s_list
 {
