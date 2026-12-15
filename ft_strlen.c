@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strlen.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: gb-c-d-p <gb-c-d-p@student.42.fr>          +#+  +:+       +#+        */
+/*   By: paperella <paperella@student.42.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 17:17:06 by gb-c-d-p          #+#    #+#             */
-/*   Updated: 2026/12/07 18:01:21 by gb-c-d-p         ###   ########.fr       */
+/*   Updated: 2026/12/15 16:50:51 by paperella        ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,16 +22,16 @@ size_t	ft_strlen(const char *str)
 	return(i);
 }
 
-int	main(int argc, char **argv)
-{
-	int	i;
+// int	main(int argc, char **argv)
+// {
+// 	int	i;
 
-	if (argc == 2)
-	{
-		i = 0;
-		printf("%d", ft_strlen(&argv[1][i]));
-		printf("\n");
-		i++;
-	}
-	return (0);
-}
+// 	if (argc == 2)
+// 	{
+// 		i = 0;
+// 		printf("%d", ft_strlen(&argv[1][i]));
+// 		printf("\n");
+// 		i++;
+// 	}
+// 	return (0);
+// }
