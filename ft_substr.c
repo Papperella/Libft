@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_substr.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: gb-c-d-p <gb-c-d-p@student.42.fr>          +#+  +:+       +#+        */
+/*   By: paperella <paperella@student.42.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/11 15:58:21 by gb-c-d-p          #+#    #+#             */
-/*   Updated: 2026/12/11 18:28:15 by gb-c-d-p         ###   ########.fr       */
+/*   Updated: 2026/12/16 15:02:54 by paperella        ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -34,7 +34,6 @@ char    *ft_substr(char const *s, unsigned int start, size_t len)
         substr[i] = s[start + i];
         i++;
     }
-    substr[i] = '\0';
     return (substr);
 }
 
