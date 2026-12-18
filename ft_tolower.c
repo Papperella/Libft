@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_tolower.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: gb-c-d-p <gb-c-d-p@student.42.fr>          +#+  +:+       +#+        */
+/*   By: paperella <paperella@student.42.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/24 13:39:20 by gb-c-d-p          #+#    #+#             */
-/*   Updated: 2026/12/07 18:01:21 by gb-c-d-p         ###   ########.fr       */
+/*   Updated: 2026/12/18 15:57:38 by paperella        ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,7 +18,7 @@ int	ft_tolower(int c)
 		return (c + 32);
 	return (c);
 }
-
+/*
 int	main(int argc, char **argv)
 {
 	int	i;
@@ -35,3 +35,4 @@ int	main(int argc, char **argv)
 	printf("\n");
 	return (0);
 }
+*/

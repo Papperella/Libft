@@ -6,13 +6,13 @@
 /*   By: paperella <paperella@student.42.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/15 22:05:11 by paperella         #+#    #+#             */
-/*   Updated: 2026/12/16 19:13:12 by paperella        ###   ########.fr       */
+/*   Updated: 2026/12/18 15:55:48 by paperella        ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-static	void *free_arr(char **arr, size_t n)
+static void	*free_arr(char **arr, size_t n)
 {
 	while (n > 0)
 	{
@@ -27,7 +27,7 @@ static size_t	n_strs(char const *s, char space)
 {
 	size_t	n;
 	size_t	i;
-	
+
 	n = 0;
 	i = 0;
 	while (s[i])
@@ -47,26 +47,26 @@ static size_t	n_strs(char const *s, char space)
 static size_t	get_slen(char const *s, char c)
 {
 	size_t	len;
-	
+
 	len = 0;
 	if (ft_strchr(s, c))
 		len = ft_strchr(s, c) - s;
-	else 
+	else
 		len = ft_strlen(s);
-	return(len);
+	return (len);
 }
 
-char **ft_split(char const *s, char c)
+char	**ft_split(char const *s, char c)
 {
 	char	**arr;
 	size_t	len;
 	size_t	i;
 
 	if (!s)
-		return(NULL);
-	arr = ft_calloc(n_strs(s, c) + 1, sizeof (char *));
+		return (NULL);
+	arr = ft_calloc(n_strs(s, c) + 1, sizeof(char *));
 	if (!arr)
-		return(NULL);
+		return (NULL);
 	i = 0;
 	while (*s)
 	{
@@ -85,19 +85,19 @@ char **ft_split(char const *s, char c)
 	return (arr);
 }
 /*
-int main()
+int	main(void)
 {
 	char const *s = "        ";
 	char c = ' ';
 	size_t	i = 0;
 	char **bullshit = ft_split(s, c);
-	
+
 	while (bullshit[i])
 	{
 		printf("%s\n", bullshit[i]);
 		free(bullshit[i]);
 		i++;
 	}
-	free(bullshit); 
+	free(bullshit);
 	return (0);
 }*/

@@ -3,40 +3,40 @@
 /*                                                        :::      ::::::::   */
 /*   ft_memcmp.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: gb-c-d-p <gb-c-d-p@student.42.fr>          +#+  +:+       +#+        */
+/*   By: paperella <paperella@student.42.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/01 16:27:03 by gb-c-d-p          #+#    #+#             */
-/*   Updated: 2026/12/07 18:01:21 by gb-c-d-p         ###   ########.fr       */
+/*   Updated: 2026/12/18 15:54:49 by paperella        ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-int ft_memcmp(const void *s1, const void *s2, size_t n)
+int	ft_memcmp(const void *s1, const void *s2, size_t n)
 {
 	unsigned int	i;
-    unsigned char   *ss1;
-    unsigned char   *ss2;
-    
-    ss1 = (unsigned char *)s1;
-    ss2 = (unsigned char *)s2;
+	unsigned char	*ss1;
+	unsigned char	*ss2;
+
+	ss1 = (unsigned char *)s1;
+	ss2 = (unsigned char *)s2;
 	i = 0;
 	if (n == 0)
 		return (0);
 	while (i < n)
-    {
-        if (ss1[i] != ss2[i])
-            return (ss1[i] - ss2[i]);
-        i++;
-    }
+	{
+		if (ss1[i] != ss2[i])
+			return (ss1[i] - ss2[i]);
+		i++;
+	}
 	return (0);
 }
 /*
 int main ()
 {
 	char	ptr1[100] = "aAA";
-    char	ptr2[100] = "aaA";
-    
+	char	ptr2[100] = "aaA";
+
 	printf("MINE: %d\n", ft_memcmp(ptr1, ptr2, 3));
 	printf("STD: %d\n", memcmp(ptr1, ptr2, 3));
 	return(0);

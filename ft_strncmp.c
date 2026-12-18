@@ -3,16 +3,16 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strncmp.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: gb-c-d-p <gb-c-d-p@student.42.fr>          +#+  +:+       +#+        */
+/*   By: paperella <paperella@student.42.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/01 14:04:25 by gb-c-d-p          #+#    #+#             */
-/*   Updated: 2026/12/07 18:01:21 by gb-c-d-p         ###   ########.fr       */
+/*   Updated: 2026/12/18 15:56:49 by paperella        ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-int ft_strncmp(const char *s1, const char *s2, size_t n)
+int	ft_strncmp(const char *s1, const char *s2, size_t n)
 {
 	unsigned int	i;
 
@@ -28,7 +28,7 @@ int	main(void)
 {
 	char	s1[] = "12345678";
 	char	s2[] = "1234567";
-	
+
 	printf("%d\n", ft_strncmp(s1, s2, 9));
 	printf("%d\n", strncmp(s1, s2, 9));
 	return (0);

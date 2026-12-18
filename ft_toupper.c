@@ -6,7 +6,7 @@
 /*   By: paperella <paperella@student.42.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 17:57:43 by gb-c-d-p          #+#    #+#             */
-/*   Updated: 2026/12/15 15:56:45 by paperella        ###   ########.fr       */
+/*   Updated: 2026/12/18 15:57:53 by paperella        ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,7 +18,7 @@ int	ft_toupper(int c)
 		return (c - 32);
 	return (c);
 }
-
+/*
 int	main(int argc, char **argv)
 {
 	int	i;
@@ -35,3 +35,4 @@ int	main(int argc, char **argv)
 	printf("\n");
 	return (0);
 }
+*/

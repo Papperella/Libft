@@ -6,7 +6,7 @@
 /*   By: paperella <paperella@student.42.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/14 14:46:39 by paperella         #+#    #+#             */
-/*   Updated: 2026/12/15 22:04:45 by paperella        ###   ########.fr       */
+/*   Updated: 2026/12/18 15:56:09 by paperella        ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -31,8 +31,7 @@ char	*ft_strjoin(char const *s1, char const *s2)
 // int main()
 // {
 // 	char str1[] = "Hollow";
-// 	char str2[] = " Knight";
-	
+// 	char str2[] = " Knight"
 // 	printf("%s\n", ft_strjoin(str1, str2));
 // 	return(0);
 // }

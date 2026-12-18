@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_memchr.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: gb-c-d-p <gb-c-d-p@student.42.fr>          +#+  +:+       +#+        */
+/*   By: paperella <paperella@student.42.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/01 15:17:45 by gb-c-d-p          #+#    #+#             */
-/*   Updated: 2026/12/07 18:01:21 by gb-c-d-p         ###   ########.fr       */
+/*   Updated: 2026/12/18 15:54:41 by paperella        ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,18 +15,18 @@
 void	*ft_memchr(const void *s, int c, size_t n)
 {
 	unsigned char	cc;
-    unsigned char	*ptr;
-	size_t	i;
-	
+	unsigned char	*ptr;
+	size_t			i;
+
 	ptr = (unsigned char *)s;
-    cc = (unsigned char)c;
+	cc = (unsigned char)c;
 	i = 0;
 	while (i < n)
-    {
+	{
 		if (ptr[i] == cc)
-     		return ((void *)(ptr + i));
-        i++;
-    }
+			return ((void *)(ptr + i));
+		i++;
+	}
 	return (NULL);
 }
 /*

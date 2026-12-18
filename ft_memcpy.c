@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_memcpy.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: gb-c-d-p <gb-c-d-p@student.42.fr>          +#+  +:+       +#+        */
+/*   By: paperella <paperella@student.42.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/24 14:50:54 by gb-c-d-p          #+#    #+#             */
-/*   Updated: 2026/12/07 18:01:21 by gb-c-d-p         ###   ########.fr       */
+/*   Updated: 2026/12/18 15:54:59 by paperella        ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,10 +16,9 @@ void	*ft_memcpy(void *dest, const void *src, unsigned int n)
 {
 	unsigned char	*temp_dest;
 	unsigned char	*temp_src;
-	
-	temp_dest = (unsigned char *) dest;
-	temp_src = (unsigned char *) src;
-	
+
+	temp_dest = (unsigned char *)dest;
+	temp_src = (unsigned char *)src;
 	while (n > 0)
 	{
 		*temp_dest = *temp_src;
@@ -34,7 +33,7 @@ int	main(void)
 {
 	char src[] = "123";
 	char dest[] = "xxxxxxxx";
-	
+
 	ft_memcpy(dest, src, 3);
 	printf("%s\n", dest);
 	return (0);

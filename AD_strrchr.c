@@ -3,26 +3,26 @@
 /*                                                        :::      ::::::::   */
 /*   AD_strrchr.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: gb-c-d-p <gb-c-d-p@student.42.fr>          +#+  +:+       +#+        */
+/*   By: paperella <paperella@student.42.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 18:55:44 by gb-c-d-p          #+#    #+#             */
-/*   Updated: 2026/12/07 18:02:06 by gb-c-d-p         ###   ########.fr       */
+/*   Updated: 2026/12/18 15:51:15 by paperella        ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-char    *ft_strrchr(const char *s, int c)
+char	*ft_strrchr(const char *s, int c)
 {
-    size_t  i;
+	size_t	i;
 
 	i = 0;
 	while (s[i])
 		i++;
 	while (i - 1)
-    {
+	{
 		if (s[i] == c)
-			return((char *)s + i);
+			return ((char *)s + i);
 		i--;
 	}
 	return (0);
