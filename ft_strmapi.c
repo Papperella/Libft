@@ -6,7 +6,7 @@
 /*   By: paperella <paperella@student.42.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/18 16:03:53 by paperella         #+#    #+#             */
-/*   Updated: 2026/12/18 16:40:37 by paperella        ###   ########.fr       */
+/*   Updated: 2026/12/18 16:41:21 by paperella        ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -28,7 +28,6 @@ char	*ft_strmapi(char const *s, char (*f)(unsigned int, char))
 	while (i < len)
 	{
 		new[i] = f(i, s[i]);
-		printf("i = %zu, char = %c\n", i, s[i]);
 		i++;
 	}
 	return (new);
