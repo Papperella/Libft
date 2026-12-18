@@ -6,14 +6,11 @@
 /*   By: paperella <paperella@student.42.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/18 16:42:16 by paperella         #+#    #+#             */
-/*   Updated: 2026/12/18 16:54:43 by paperella        ###   ########.fr       */
+/*   Updated: 2026/12/18 18:00:56 by paperella        ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
-
-#include <stdio.h>
-#include <ctype.h>
 
 void	ft_striteri(char *s, void (*f)(unsigned int, char *))
 {

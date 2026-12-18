@@ -6,7 +6,7 @@
 /*   By: paperella <paperella@student.42.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 17:38:38 by gb-c-d-p          #+#    #+#             */
-/*   Updated: 2026/12/18 15:58:25 by paperella        ###   ########.fr       */
+/*   Updated: 2026/12/18 18:01:05 by paperella        ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,6 +20,7 @@
 # include <stdlib.h>
 # include <string.h>
 # include <unistd.h>
+# include <ctype.h>
 
 typedef struct s_list
 {
