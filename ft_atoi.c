@@ -3,16 +3,16 @@
 /*                                                        :::      ::::::::   */
 /*   ft_atoi.c                                          :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: gb-c-d-p <gb-c-d-p@student.42.fr>          +#+  +:+       +#+        */
+/*   By: paperella <paperella@student.42.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/01 18:32:47 by gb-c-d-p          #+#    #+#             */
-/*   Updated: 2026/12/07 18:01:21 by gb-c-d-p         ###   ########.fr       */
+/*   Updated: 2026/12/19 00:05:54 by paperella        ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-int	ft_atoi(char *str)
+int	ft_atoi(const char *str)
 {
 	int	sign;
 	int	n;
@@ -25,10 +25,10 @@ int	ft_atoi(char *str)
 	{
 		while (str[i] == ' ' || (str[i] >= 9 && str[i] <= 13))
 			i++;
-		while (str[i] == '+' || str[i] == '-')
+		if (str[i] == '+' || str[i] == '-')
 		{
 			if (str[i] == '-')
-				sign = -sign;
+				sign = -1;
 			i++;
 		}
 		while (str[i] >= '0' && str[i] <= '9' && str[i])

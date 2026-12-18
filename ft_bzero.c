@@ -6,13 +6,13 @@
 /*   By: paperella <paperella@student.42.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/24 14:23:43 by gb-c-d-p          #+#    #+#             */
-/*   Updated: 2026/12/18 15:51:36 by paperella        ###   ########.fr       */
+/*   Updated: 2026/12/18 22:11:30 by paperella        ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-void	ft_bzero(void *s, unsigned int n)
+void	ft_bzero(void *s, size_t n)
 {
 	unsigned char	*temp_s;
 

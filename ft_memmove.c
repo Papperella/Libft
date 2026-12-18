@@ -6,7 +6,7 @@
 /*   By: paperella <paperella@student.42.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/25 12:28:10 by paperella         #+#    #+#             */
-/*   Updated: 2026/12/18 15:55:35 by paperella        ###   ########.fr       */
+/*   Updated: 2026/12/18 23:02:55 by paperella        ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,12 +14,14 @@
 
 void	*ft_memmove(void *dest, const void *src, size_t n)
 {
-	unsigned char	*temp_dest;
-	unsigned char	*temp_src;
-	size_t			i;
+	char	*temp_dest;
+	char	*temp_src;
+	size_t	i;
 
-	temp_dest = (unsigned char *)dest;
-	temp_src = (unsigned char *)src;
+	if (!dest && !src)
+		return (NULL);
+	temp_dest = (char *)dest;
+	temp_src = (char *)src;
 	i = 0;
 	if (temp_dest > temp_src)
 	{
@@ -28,8 +30,11 @@ void	*ft_memmove(void *dest, const void *src, size_t n)
 	}
 	else
 	{
-		while (i++ < n)
-			temp_dest[i] = temp_dest[i];
+		while (i < n)
+		{
+			temp_dest[i] = temp_src[i];
+			i++;
+		}
 	}
 	return (dest);
 }

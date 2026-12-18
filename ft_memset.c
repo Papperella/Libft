@@ -6,13 +6,13 @@
 /*   By: paperella <paperella@student.42.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 17:31:34 by gb-c-d-p          #+#    #+#             */
-/*   Updated: 2026/12/18 15:55:44 by paperella        ###   ########.fr       */
+/*   Updated: 2026/12/18 22:11:08 by paperella        ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-void	*ft_memset(void *s, int c, unsigned int n)
+void	*ft_memset(void *s, int c, size_t n)
 {
 	unsigned char	*temp_s;
 	unsigned char	temp_c;

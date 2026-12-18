@@ -6,7 +6,7 @@
 /*   By: paperella <paperella@student.42.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/01 17:10:45 by gb-c-d-p          #+#    #+#             */
-/*   Updated: 2026/12/18 15:56:55 by paperella        ###   ########.fr       */
+/*   Updated: 2026/12/18 23:22:36 by paperella        ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,19 +14,19 @@
 
 char	*ft_strnstr(const char *haystack, const char *needle, size_t len)
 {
-	unsigned int	i;
-	unsigned int	j;
+	size_t	i;
+	size_t	j;
 
 	i = 0;
-	if (!*needle)
+	if (needle[0] == 0)
 		return ((char *)haystack);
 	while (haystack[i] && i < len)
 	{
 		j = 0;
-		while (haystack[i + j] == needle[j] && (i + j) < len)
+		while ((i + j) < len && haystack[i + j] == needle[j])
 		{
 			if (needle[j + 1] == '\0')
-				return ((char *)haystack);
+				return ((char *)haystack + i);
 			j++;
 		}
 		i++;

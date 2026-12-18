@@ -6,7 +6,7 @@
 /*   By: paperella <paperella@student.42.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/15 17:28:30 by paperella         #+#    #+#             */
-/*   Updated: 2026/12/18 15:57:00 by paperella        ###   ########.fr       */
+/*   Updated: 2026/12/19 00:27:46 by paperella        ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,7 +26,7 @@ char	*ft_strtrim(char const *s1, char const *set)
 		s1_zero++;
 	while (s1_fin > s1_zero && ft_strchr(set, s1[s1_fin]))
 		s1_fin--;
-	trim = (char *)malloc(sizeof(char) * (s1_fin - s1_zero + 1));
+	trim = (char *)malloc(sizeof(char) * (s1_fin - s1_zero + 2));
 	if (!trim)
 		return (NULL);
 	ft_strlcpy(trim, &s1[s1_zero], s1_fin - s1_zero + 2);

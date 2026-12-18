@@ -6,7 +6,7 @@
 /*   By: paperella <paperella@student.42.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 14:23:42 by gb-c-d-p          #+#    #+#             */
-/*   Updated: 2026/12/18 15:51:46 by paperella        ###   ########.fr       */
+/*   Updated: 2026/12/19 00:14:06 by paperella        ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,8 +14,8 @@
 
 void	*ft_calloc(size_t nmemb, size_t size)
 {
-	unsigned char	*tmp;
-	size_t			i;
+	char	*tmp;
+	size_t	i;
 
 	i = 0;
 	if (nmemb == 0 || size == 0)
@@ -25,7 +25,7 @@ void	*ft_calloc(size_t nmemb, size_t size)
 	}
 	else if (nmemb > INT_MAX / size)
 		return (0);
-	tmp = malloc(nmemb * sizeof size);
+	tmp = malloc(nmemb * size);
 	if (!tmp)
 		return (0);
 	while (i < nmemb * size)
