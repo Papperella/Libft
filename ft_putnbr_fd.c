@@ -6,7 +6,7 @@
 /*   By: paperella <paperella@student.42.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/18 17:11:18 by paperella         #+#    #+#             */
-/*   Updated: 2026/12/18 17:32:03 by paperella        ###   ########.fr       */
+/*   Updated: 2026/12/18 17:34:34 by paperella        ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -30,9 +30,9 @@ void	ft_putnbr_fd(int n, int fd)
 	else
 		ft_putchar_fd(n + '0', fd);
 }
-int main()
+/*int main()
 {
 	int n = 21;
 	ft_putnbr_fd(n, 1);
 	return(0);
-}
+}*/
