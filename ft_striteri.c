@@ -6,7 +6,7 @@
 /*   By: paperella <paperella@student.42.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/18 16:42:16 by paperella         #+#    #+#             */
-/*   Updated: 2026/12/18 18:00:56 by paperella        ###   ########.fr       */
+/*   Updated: 2026/12/19 12:34:37 by paperella        ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,6 +17,8 @@ void	ft_striteri(char *s, void (*f)(unsigned int, char *))
 	size_t	i;
 	size_t	len;
 
+	if (!s || !f)
+		return ;
 	i = 0;
 	len = ft_strlen(s);
 	while (i < len)

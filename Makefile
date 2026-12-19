@@ -6,7 +6,7 @@
 #    By: paperella <paperella@student.42.fr>        +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/12/18 22:07:21 by paperella         #+#    #+#              #
-#    Updated: 2026/12/19 00:38:51 by paperella        ###   ########.fr        #
+#    Updated: 2026/12/19 13:10:01 by paperella        ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -60,7 +60,8 @@ FILES_B = 	ft_lstnew \
 	  		ft_lstadd_back \
 	  		ft_lstdelone \
 	  		ft_lstclear \
-	  		ft_lstiter 
+	  		ft_lstiter \
+			ft_lstmap
 
 SRCS_DIR = ./
 SRCS = $(addprefix $(SRCS_DIR), $(addsuffix .c, $(FILES)))
@@ -71,7 +72,7 @@ OBJS = $(addprefix $(OBJS_DIR), $(addsuffix .o, $(FILES)))
 OBJS_B = $(addprefix $(OBJS_DIR), $(addsuffix .o, $(FILES_B)))
 
 
-.c.o: $(SRCS)
+.c.o:
 	$(CC) $(CFLAGS) -c -o $@ $<
 
 $(NAME): $(OBJS)

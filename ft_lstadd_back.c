@@ -6,7 +6,7 @@
 /*   By: paperella <paperella@student.42.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/18 18:36:30 by paperella         #+#    #+#             */
-/*   Updated: 2026/12/18 18:54:32 by paperella        ###   ########.fr       */
+/*   Updated: 2026/12/19 12:49:12 by paperella        ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,6 +16,8 @@ void	ft_lstadd_back(t_list **lst, t_list *new)
 {
 	t_list	*back;
 
+	if (!lst || !new)
+		return ;
 	back = ft_lstlast(*lst);
 	if (!back)
 		*lst = new;

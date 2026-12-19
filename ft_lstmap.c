@@ -6,7 +6,7 @@
 /*   By: paperella <paperella@student.42.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/18 21:23:47 by paperella         #+#    #+#             */
-/*   Updated: 2026/12/19 12:20:16 by paperella        ###   ########.fr       */
+/*   Updated: 2026/12/19 12:54:23 by paperella        ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,15 +16,19 @@ t_list	*ft_lstmap(t_list *lst, void *(*f)(void *), void (*del)(void *))
 {
 	t_list	*fin_lst;
 	t_list	*add_node;
+	void	*save;
 
-	if (!lst || !del || !f)
+	if (!lst || !f)
 		return (NULL);
 	fin_lst = NULL;
+	save = NULL;
 	while (lst)
 	{
-		add_node = ft_lstnew(f(lst->content));
+		save = f((lst->content));
+		add_node = ft_lstnew(save);
 		if (!add_node)
 		{
+			del(save);
 			ft_lstclear(&fin_lst, del);
 			return (NULL);
 		}
